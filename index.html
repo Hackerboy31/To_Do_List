@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>To-Do List App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">TaskMaster</div>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Tasks</a></li>
+        <li><a href="#">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Full-width paragraph below navbar -->
+    <div class="info-box">
+      <h2>Welcome to TaskMaster</h2>
+      <p class="description">
+        This To-Do List app helps you stay organized and productive throughout your day.
+        Add tasks, then choose if they are done or not. Track your completed and incomplete tasks separately.
+      </p>
+    </div>
+
+    <!-- Grid layout: completed | to-do | incomplete -->
+    <div class="task-grid">
+
+      <!-- Left: Completed Tasks -->
+      <div class="task-box">
+        <h3>Completed Tasks</h3>
+        <div id="completedCounter" class="task-counter">
+          Completed Tasks: 0
+        </div>
+        <ul id="completedTaskList"></ul>
+      </div>
+
+      <!-- Middle: To-Do Input -->
+      <div class="container">
+        <h1>My To-Do List</h1>
+        <div class="input-group">
+          <input type="text" id="taskInput" placeholder="Enter a new task" />
+          <button id="addBtn">Add Task</button>
+        </div>
+
+        <!-- Total task counter -->
+        <div id="totalCounter" class="task-counter">
+          Total Tasks: 0
+        </div>
+
+        <!-- To-Do Task List -->
+        <ul id="taskList"></ul>
+      </div>
+
+      <!-- Right: Incomplete Tasks -->
+      <div class="task-box">
+        <h3>Incomplete Tasks</h3>
+        <div id="incompleteCounter" class="task-counter">
+          Not Completed Tasks: 0
+        </div>
+        <ul id="incompleteTaskList"></ul>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 TaskMaster App. All rights reserved.</p>
+  </footer>
+
+  <script src="java.js"></script>
+</body>
+</html>
